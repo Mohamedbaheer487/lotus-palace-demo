@@ -1,0 +1,14 @@
+/* Lotus Palace - mustard shopfront, lacquer black, velvet red */
+:root{--scheme:light;--bg:#f6e9c8;--bg2:#efddb0;--card:#fdf6e3;--line:rgba(40,24,4,.14);--line2:rgba(40,24,4,.3);--tx:#1d1306;--tx2:#4b3a1f;--mut:#78633c;--acc:#a3211b;--acc2:#a3211b;--accTx:#fff4dc;--btn:#a3211b;--in:#fffaf0;--glow:rgba(214,150,20,.16);--disp:'Yeseva One',serif;--dispAr:'Aref Ruqaa',serif;--dispW:400;--r:18px;--rb:10px;--bqShade:rgba(24,12,2,.5)}
+html[lang=ar]{--dispW:700}html[lang=en] h1,html[lang=en] h2{letter-spacing:-.015em;line-height:1.04}html[lang=ar] h1,html[lang=ar] h2{line-height:1.4}
+.marquee{background:#1d1306;border:0}.mq div{color:#e9b43a;font-family:var(--disp);font-size:20px;text-transform:none;letter-spacing:0}html[lang=ar] .mq div{font-family:var(--dispAr)}.mq i{color:#a3211b}
+/* eight-point tile strip, from the shop's wooden arabesque */
+.stats{background:radial-gradient(circle at 50% 50%,transparent 5px,rgba(163,33,27,.13) 5.5px 6.5px,transparent 7px) 0 0/26px 26px}
+.g-film .wall figure{border-color:#1d1306}
+.foot{background:#1d1306;color:#f6e9c8}.foot .brand small,.foot .soc,.foot .call{color:#e9b43a}.demo{color:#a8946c}
+.lp-g{grid-template-columns:1fr 1fr}.lp-b{aspect-ratio:1.5}.lp-b>img{object-position:50% 50%}
+.lp-b b{position:absolute;transform:translate(-50%,-50%) rotate(var(--a));width:9.4%;text-align:center;font:400 clamp(8px,calc(16cqw/var(--n,5)),24px)/.95 'Caveat',cursive;color:#1e3a86;pointer-events:none}html[lang=ar] .lp-b b{font-family:'Aref Ruqaa',serif;font-weight:700;font-size:clamp(7px,calc(12cqw/var(--n,5)),18px)}
+.lp-b{container-type:inline-size}.lp-b b.w{animation:lpw .7s ease both}@keyframes lpw{from{clip-path:inset(0 100% 0 0);opacity:.2}to{clip-path:inset(-10% -10% -10% -10%);opacity:1}}html[dir=rtl] .lp-b b.w{animation-name:lpwr}@keyframes lpwr{from{clip-path:inset(0 0 0 100%);opacity:.2}to{clip-path:inset(-10%);opacity:1}}
+@media (max-width:1000px){.lp-g{grid-template-columns:1fr}}
+@media (max-width:600px){.lp-b{margin:0 -18px;border-radius:0}}
+.hero.cine em,.hero.cine .kick,.hero.cine .stats b{color:#f0be4a}
